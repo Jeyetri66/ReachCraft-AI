@@ -1,4 +1,4 @@
-# ReachCraft AI – AI-Powered Cold Email Generator
+# ReachCraft AI 
 
 ReachCraft AI is an AI-powered application that automates personalized cold email generation using company research and Large Language Models (LLMs). It retrieves relevant company information from the web and uses the gathered context to generate professional outreach emails.
 
